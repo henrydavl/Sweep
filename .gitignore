@@ -1,0 +1,7 @@
+.build/
+build/
+dist/
+.DS_Store
+
+# Machine-specific: which codesigning certificate to use. See README.
+.signing-identity
